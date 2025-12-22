@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Online shopping </title>
+    <style>
+        
+        .container{
+           display: flex;
+           flex-direction:row;
+           gap: 25px;
+           justify-content: space-evenly;
+           padding-top: 20px;
+           margin: 20px auto;
+           box-shadow: 0px 0px 20px black;
+        }
+        img{
+            height: 100px;
+            width: 100px;
+           /* border: 2px solid black;*/
+        }
+        h3{
+            text-align: center;
+        }
+        /*---------------------navbar----------------*/
+    
+        nav{
+            display: flex;
+            justify-content:space-evenly;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+
+        }
+        nav>.items>h2{
+            color: blue;
+            font-family: cursive;
+        }
+        nav>.items>.inp
+        {
+            background-color:rgb(237, 241, 243);
+            padding: 5px 10px;
+            border-radius: 3px;
+
+        }
+        nav>.items>.inp>input{
+            width: 300px;
+            padding: 7px;
+            border: none;
+            outline: none;
+            background: transparent;
+        }
+        nav>.items>a{
+            text-decoration:none;
+            color: black;
+        
+        }
+        nav>.items>button
+        {
+            font-size:20px;
+            background: none;
+            border: none;
+        }
+        a{
+            text-decoration: none;
+        }
+        /* .child
+        {
+            background-color: plum;
+            width: 200px;
+            margin-top: 10px;
+            visibility: hidden;
+        }
+        nav>.items>button>.child>{
+            display: block;
+            text-decoration: none;
+        }
+
+        nav>.items>button:hover>.child
+        {
+            visibility: visible;
+        }*/
+        /*-------------------products-----------------*/
+        .container1{
+            margin: 10px;
+            display: flex;
+            justify-content: space-evenly;
+        }
+        .container1>.items{
+            width: 200px;
+            background-color: white;
+            box-sizing: 20px;
+            box-shadow: 0px 0px 20px grey;
+        }
+        .img1{
+            height: 200px;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="items">
+            <h2>Flipcart</h2>
+            <span>Explore <span style="color: orange; font-family: cursive;">plus</span></span>
+        </div>
+        <div class="items">
+            <div class="inp">
+                <span><i class="bi bi-search"></i></span><input type="text" placeholder="search for products,Brands & more">
+            </div>
+        </div>
+        <div class="items">
+            <button><i class="bi bi-person-circle"></i> Login <i class="bi bi-chevron-down"></i></button>
+        </div>
+        </div>
+        <div class="items">
+            <a href=""><i class="bi bi-cart3"></i>Cart</a>
+        </div>
+        <div class="items">
+            <a href=""><i class="bi bi-shop-window"></i>Become a Seller</a>
+        </div>
+        <div class="items"><h3><i class="bi bi-three-dots-vertical"></i></h3></div>
+    </nav>
+
+    <div class="container" >
+        <div>
+            <img src="../../Images/surfexcel.jpg" alt="">
+            <h3>Surfexcel</h3>
+        </div>
+        <div>
+            <img src="../../Images/mobile.jpg" alt="">
+            <h3>Mobile</h3>
+        </div>
+        <div>
+            <img src="../../Images/scooty.jpg" alt="">
+            <h3>Scooty</h3>
+        </div>
+        <div>
+            <img src="../../Images/shoes.jpg" alt="">
+            <h3>Shoes</h3>
+        </div>
+        <div>
+            <img src="../../Images/saree.jpg" alt="">
+            <h3>Saree</h3>
+        </div>
+        <div>
+            <img src="../../Images/electronic.jpg" alt="">
+            <h3>Electronics</h3>
+        </div>
+        <div>
+            <img src="../../Images/Toys.jpg" alt="">
+            <h3>Toys</h3>
+        </div>
+    </div>
+
+
+    <div class="container1" >
+        <div class="items">
+            <img class="img1" src="https://m.media-amazon.com/images/I/519WVl8bNVL._SL1000_.jpg" alt="">
+            <h3>pones</h3>
+            <h3 style="color: red;"><span style="text-decoration: line-through;">199/-</span><span style="color: green;">30%Offer</span><br> <i class="bi bi-currency-rupee"></i>90</h3>
+        </div>
+        <div class="items">
+            <img class="img1" src="https://tiimg.tistatic.com/fp/1/007/883/10-grams-packaging-size-golden-lakme-foundation-cream--475.jpg" alt="">
+            <h3>Lakme Foundation</h3>
+            <h3 style="color: red;"><span style="text-decoration: line-through;">230/-</span><span style="color: green;">30% offer</span><br><i class="bi bi-currency-rupee"></i>200</h3>
+        </div>
+        <div class="items">
+            <img class="img1" src="https://mamaearth.lk/wp-content/uploads/2022/11/51YNFDXmfOL._SL1200_.jpg" alt="">
+            <h3>mamaearth lipstick</h3>
+            <h3 style="color: red;"><span style="text-decoration: line-through;">199/-</span><span style="color: green;">30%Offer</span><br><i class="bi bi-currency-rupee"></i>350</h3>
+        </div>
+        <div class="items">
+            <img class="img1" src="https://th.bing.com/th/id/OIP.ZIMQLkWtJxKCHrJIR5SlvQHaHa?w=191&h=191&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="">
+            <h3>Sweetheart perfume</h3>
+            <h3 style="color: red;"><span style="text-decoration: line-through;">199/-</span><span style="color: green;">30%Offer</span><br><i class="bi bi-currency-rupee"></i>100</h3>
+        </div>
+    </div>
+    
+     <div class="container1" >
+        <div class="items">
+            <img class="img1" src="https://m.media-amazon.com/images/I/519WVl8bNVL._SL1000_.jpg" alt="">
+            <h3>Ponds</h3>
+            <h3 style="color: red;"><span style="text-decoration: line-through;">120</span><span style="color: green;">30% offer </span><br><i class="bi bi-currency-rupee"></i>90</h3>
+        </div>
+        <div class="items">
+            <img class="img1" src="https://tiimg.tistatic.com/fp/1/007/883/10-grams-packaging-size-golden-lakme-foundation-cream--475.jpg" alt="">
+            <h3>Lakme Foundation</h3>
+            <h3 style="color: red;"><span style="text-decoration: line-through;">199/-</span><span style="color: green;">30%Offer</span><br><i class="bi bi-currency-rupee"></i>200</h3>
+        </div>
+        <div class="items">
+            <img class="img1" src="https://mamaearth.lk/wp-content/uploads/2022/11/51YNFDXmfOL._SL1200_.jpg" alt="">
+            <h3>mamaearth lipstick</h3>
+            <h3 style="color: red;"><span style="text-decoration: line-through;">199/-</span><span style="color: green;">30%Offer</span><br><i class="bi bi-currency-rupee"></i>350</h3>
+        </div>
+        <div class="items">
+            <img class="img1" src="https://th.bing.com/th/id/OIP.ZIMQLkWtJxKCHrJIR5SlvQHaHa?w=191&h=191&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="">
+            <h3>Sweetheart perfume</h3>
+            <h3 style="color: red;"><span style="text-decoration: line-through;">199/-</span><span style="color: green;">30%Offer</span><br><i class="bi bi-currency-rupee"></i>100</h3>
+        </div>
+    </div>
+
+     <div class="container1" >
+        <div class="items">
+            <img class="img1" src="https://m.media-amazon.com/images/I/519WVl8bNVL._SL1000_.jpg" alt="">
+            <h3>Ponds</h3>
+            <h3 style="color: red;"><span style="text-decoration: line-through;">199/-</span><span style="color: green;">30%Offer</span><br><i class="bi bi-currency-rupee"></i>90</h3>
+        </div>
+        <div class="items">
+            <img class="img1" src="https://tiimg.tistatic.com/fp/1/007/883/10-grams-packaging-size-golden-lakme-foundation-cream--475.jpg" alt="">
+            <h3>Lakme Foundation</h3>
+            <h3 style="color: red;"><span style="text-decoration: line-through;">199/-</span><span style="color: green;">30%Offer</span><br><i class="bi bi-currency-rupee"></i>200</h3>
+        </div>
+        <div class="items">
+            <img class="img1" src="https://mamaearth.lk/wp-content/uploads/2022/11/51YNFDXmfOL._SL1200_.jpg" alt="">
+            <h3>mamaearth lipstick</h3>
+            <h3 style="color: red;"><span style="text-decoration: line-through;">199/-</span><span style="color: green;">30%Offer</span><br><i class="bi bi-currency-rupee"></i>350</h3>
+        </div>
+        <div class="items">
+            <img class="img1" src="https://th.bing.com/th/id/OIP.ZIMQLkWtJxKCHrJIR5SlvQHaHa?w=191&h=191&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="">
+            <h3>Sweetheart perfume</h3>
+            <h3 style="color: red;"><span style="text-decoration: line-through;">199/-</span><span style="color: green;">30%Offer</span><br><i class="bi bi-currency-rupee"></i>100</h3>
+        </div>
+    </div>
+</body>
+</html>
